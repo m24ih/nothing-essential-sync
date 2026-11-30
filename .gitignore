@@ -2,3 +2,6 @@
 *.zip
 .DS_Store
 .env
+
+# graphify
+graphify-out/
